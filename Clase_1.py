@@ -1,0 +1,6 @@
+print("¡Hola a todos! Bienvenidos a mi ejercicio.")
+print("Mi nombre es Fabio y soy docente de matemáticas.")
+print("Mi meta de aprendizaje es analizar datos con Python para tomar mejores decisiones en mis clases.")
+print("Quiero usar datos para entender por qué los estudiantes pierden matemáticas y cómo mejorar los resultados del las pruebas SABER 11.")
+print("Gracias por su atención y espero que disfruten el ejercicio.")
+print("¡Hasta luego!")
