@@ -40,7 +40,7 @@ for vehiculo in flota:
         vehiculo["categoria"] = "Prioridad alta"
         prioridad_alta += 1
 
-kilometraje_total += vehiculo["kilometraje"]
+    kilometraje_total += vehiculo["kilometraje"]
 
 cantidad = len(flota)
 promedio = kilometraje_total / cantidad
@@ -69,3 +69,4 @@ while continuar == "s":
             print("Vehículo:", vehiculo["codigo"])
             print("Kilómetros:", vehiculo["kilometraje"], "km")
             print("Estado:", vehiculo["categoria"])
+    continuar = input("¿Desea consultar otro vehículo? (S/N): ").strip().lower()
