@@ -1,0 +1,41 @@
+﻿guia,estado,dias_registrados
+G001,Entregado,2
+G002,Entregado,4
+G003,En ruta,3
+G004,Devuelto,7
+G005,Entregado,3
+G006,En ruta,5
+G007,Entregado,1
+G008,Devuelto,6
+G009,Entregado,2
+G010,En ruta,4
+G011,Entregado,5
+G012,Entregado,3
+G013,Devuelto,8
+G014,En ruta,6
+G015,Entregado,2
+G016,Entregado,4
+G017,En ruta,3
+G018,Devuelto,9
+G019,Entregado,1
+G020,En ruta,5
+G021,Entregado,6
+G022,Entregado,3
+G023,En ruta,2
+G024,Devuelto,7
+G025,Entregado,4
+G026,En ruta,8
+G027,Entregado,2
+G028,Entregado,5
+G029,Devuelto,6
+G030,En ruta,4
+G031,Entregado,3
+G032,En ruta,7
+G033,Entregado,2
+G034,Devuelto,10
+G035,Entregado,4
+G036,En ruta,3
+G037,Entregado,5
+G038,Devuelto,8
+G039,En ruta,6
+G040,Entregado,1
